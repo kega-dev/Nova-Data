@@ -2743,5 +2743,14 @@
     "class": "Hybrid",
     "avatar_url": "https://api.dicebear.com/9.x/big-ears/svg?seed=Avery",
     "last_updated": 1797608763711
+  },
+  {
+    "username": "Mr. Anthony",
+    "xp": 1940,
+    "level": 12,
+    "title": "Veteran",
+    "class": "Warrior",
+    "avatar_url": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Avery",
+    "last_updated": 1797620113063
   }
 ]
