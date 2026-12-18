@@ -2734,5 +2734,14 @@
     "class": "Warrior",
     "avatar_url": "https://api.dicebear.com/9.x/big-ears/svg?seed=Avery",
     "last_updated": 1797545091542
+  },
+  {
+    "username": "Nemesis",
+    "xp": 1240,
+    "level": 10,
+    "title": "Rookie",
+    "class": "Hybrid",
+    "avatar_url": "https://api.dicebear.com/9.x/big-ears/svg?seed=Avery",
+    "last_updated": 1797608763711
   }
 ]
