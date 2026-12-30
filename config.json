@@ -1,0 +1,127 @@
+{
+  "appsJsonUrl": "https://raw.githubusercontent.com/kega-dev/Nova-Data/data/apps.json",
+  "maintenanceMode": false,
+  "latestStoreVersion": "0",
+  "minStoreVersion": "0",
+  "storeDownloadUrl": "https://github.com/kegas-org/Nova-Store/releases",
+  "supportEmail": "tandziro890@gmail.com",
+  "easterEggUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "socials": {
+    "github": "https://github.com/kegas-org"
+  },
+  "devProfile": {
+    "name": "kega",
+    "bio": "Building the open web.",
+    "image": "https://github.com/kegas-org.png"
+  },
+  "storefrontModules": [
+    {
+      "id": "curated-row",
+      "type": "curved_apps",
+      "title": "Curated Spotlight",
+      "appIds": [
+        "youtube-revanced",
+        "MiCTS",
+        "meld",
+        "nextplayer",
+        "weathermaster",
+        "rivophoneapp",
+        "adaway",
+        "gallery",
+        "telephoto",
+        "messages",
+        "applock",
+        "librepods",
+        "sd-maid-se"
+      ]
+    },
+    {
+      "id": "recommended-bundles",
+      "type": "recommendation_bundles",
+      "title": "Recommended App Bundles",
+      "subtitle": "Collections of curated apps for your workflow",
+      "bundles": [
+        {
+          "id": "bundle-morphe-essentials",
+          "title": "Morphe Essentials",
+          "description": "Essential media and social apps, morphed for power.",
+          "badge": "Hot",
+          "icon": "fa-fire",
+          "appIds": [
+            "youtube-revanced",
+            "yt-music-revanced",
+            "google-photos-revanced",
+            "reddit-revanced",
+            "tiktok-revanced",
+            "instagram-piko",
+            "twitter-revanced"
+          ]
+        },
+        {
+          "id": "bundle-de-google",
+          "title": "De-Google",
+          "description": "Privacy-focused alternatives to stay independent.",
+          "badge": "Privacy",
+          "icon": "fa-user-secret",
+          "appIds": [
+            "rivophoneapp",
+            "gallery",
+            "messages",
+            "fossify-camera",
+            "brave-browser",
+            "material-files",
+            "pixelplay",
+            "next-player",
+            "organic-maps"
+          ]
+        },
+        {
+          "id": "bundle-power-users",
+          "title": "Power Users",
+          "description": "Advanced tools for those who want total control.",
+          "badge": "Pro",
+          "icon": "fa-terminal",
+          "appIds": [
+            "shizuku",
+            "ventoid",
+            "universal-installer",
+            "pocketpal",
+            "ashell-you",
+            "athena",
+            "disky",
+            "npatch",
+            "termux",
+            "dnsnet",
+            "sdk-monitor",
+            "antisplit-m"
+          ]
+        },
+        {
+          "id": "bundle-artcraft-suit",
+          "title": "Artcraft Suit",
+          "description": "A complete suit of ArtCraft Apps for Android.",
+          "icon": "fa-cubes",
+          "color": "linear-gradient(135deg, #6366f1, #ec4899)",
+          "appIds": [
+            "photocraft-android",
+            "vectorcraft-android",
+            "filmcraft-android",
+            "lightcraft-android",
+            "capcraft-android",
+            "effectcraft-android",
+            "designcraft-android",
+            "pdfcraft-android",
+            "wordcraft-android",
+            "gridcraft-android",
+            "deckcraft-android",
+            "soundcraft-android",
+            "cadcraft-android",
+            "figcraft-android",
+            "apelles-android"
+          ],
+          "badge": "Crazy"
+        }
+      ]
+    }
+  ]
+}
